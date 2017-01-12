@@ -1,4 +1,4 @@
-# WordPress Website Design for Small Business
+# WordPress Site Design for Small Business
 
 ![Business Website Design](https://i1.wp.com/www.malleeblue.com/wp-content/uploads/2015/09/colour-rules-for-website-design.png?w=500)
 
